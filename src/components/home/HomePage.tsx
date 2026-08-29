@@ -15,9 +15,9 @@ export function HomePage() {
         label="Products & services"
         title={
           <>
-            Clear thinking.
+            Where Creativity
             <br />
-            <span className="text-gradient">Careful making.</span>
+            <span className="text-gradient">Meets Ability</span>
           </>
         }
         description="We build products and services for health, lifestyle, careers, focus, and education — tools people actually want to use."
@@ -54,8 +54,9 @@ export function HomePage() {
           {focusAreas.map((area, i) => (
             <MotionReveal key={area.slug} delay={i * 70}>
               <article className="interactive-card group h-full p-6">
-                <span className="font-mono text-xs text-accent/80">{area.slug}</span>
-                <h3 className="mt-3 font-display text-xl font-semibold">{area.title}</h3>
+                <h3 className="font-display text-xl font-semibold text-text">
+                  {area.title}
+                </h3>
                 <p className="mt-3 text-sm leading-relaxed text-text-muted sm:text-base">
                   {area.description}
                 </p>

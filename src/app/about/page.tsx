@@ -62,7 +62,9 @@ export default function AboutPage() {
           {focusAreas.map((area, i) => (
             <MotionReveal key={area.slug} delay={i * 60}>
               <article className="interactive-card h-full p-6">
-                <h3 className="font-display text-xl font-semibold">{area.title}</h3>
+                <h3 className="font-display text-xl font-semibold text-text">
+                  {area.title}
+                </h3>
                 <p className="mt-3 text-sm leading-relaxed text-text-muted">
                   {area.description}
                 </p>

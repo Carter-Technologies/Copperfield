@@ -34,7 +34,9 @@ export default function ProductsPage() {
           {focusAreas.map((area, i) => (
             <MotionReveal key={area.slug} delay={i * 60}>
               <article className="interactive-card flex h-full flex-col p-6">
-                <h3 className="font-display text-xl font-semibold">{area.title}</h3>
+                <h3 className="font-display text-xl font-semibold text-text">
+                  {area.title}
+                </h3>
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-text-muted">
                   {area.description}
                 </p>

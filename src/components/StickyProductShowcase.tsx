@@ -63,7 +63,9 @@ export function StickyProductShowcase({
                   <span className="font-mono text-xs text-text-dim">
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <h3 className="font-display text-xl font-semibold">{area.title}</h3>
+                  <h3 className="font-display text-xl font-semibold text-text">
+                    {area.title}
+                  </h3>
                 </div>
                 <p className="mt-3 pl-8 text-base leading-relaxed text-text-muted">
                   {area.description}
